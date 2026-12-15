@@ -1,9 +1,9 @@
-# Factory-to-Customer-Shipping-Route-Efficiency-Analysis
+# Factory to Customer Shipping Route Efficiency Analysis
 
-Nassau Candy Distributor operates as a national distributor, shipping products from factories to customers across multiple US regions.
-In such operations Shipping efficiency directly affects customer satisfaction, Delays increase operational cost , Inefficient routes reduce scalability. Despite having rich order and shipment data, logistics decisions are often made without route-level efficiency intelligence.
+As a nationwide distributor, Nassau Candy Distributor ships goods from manufacturers to clients in several US states.
+Customer satisfaction is significantly impacted by shipping efficiency in such operations; delays raise operating costs; and inefficient routes limit scalability. Logistics decisions are frequently made without route-level efficiency insight, even with abundant order and shipment data.
 
-# 🍬 Nassau Candy Distributor — Shipping Route Efficiency Dashboard
+## 🍬 Nassau Candy Distributor — Shipping Route Efficiency Dashboard
 
 ![Python](https://img.shields.io/badge/Python-3.10+-blue?logo=python)
 ![Streamlit](https://img.shields.io/badge/Streamlit-Dashboard-red?logo=streamlit)
@@ -11,22 +11,19 @@ In such operations Shipping efficiency directly affects customer satisfaction, D
 ![Plotly](https://img.shields.io/badge/Plotly-Interactive%20Charts-3F4F75?logo=plotly)
 ![Status](https://img.shields.io/badge/Status-Completed-success)
 
-## 🚚 Factory-to-Customer Shipping Route Efficiency Analysis
-
-This project analyzes **Nassau Candy Distributor’s shipping operations** to understand delivery performance, identify delay-prone routes, and improve logistics decision-making.
-
-The dashboard converts raw order and shipment data into interactive insights such as **lead time, delayed shipments, route efficiency, geographic bottlenecks, ship mode performance, and executive recommendations**.
+- In order to better understand delivery performance, pinpoint routes that are prone to delays, and enhance logistics decision-making, this study examines **Nassau Candy Distributor's shipping route efficiency**.
+- In order to provide interactive insights like **lead time, delayed shipments, route efficiency, geographic bottlenecks, ship mode performance, and executive recommendations**, the dashboard transforms raw order and shipment data.
 
 ---
 
-## 🌐 Live Dashboard
+##  Live Dashboard
 
-🔗 **Streamlit App:** https://candy-shipping-analysis.streamlit.app/
+### 🔗 **Streamlit App:** https://factory-to-customer-shipping-route-efficiency-analysis-hkddpt3.streamlit.app/
 ---
 
-## 📌 Project Objective
+## Project Objective
 
-The main goal of this project is to answer one important business question:
+The main goal of this project is to give solution for important business question:
 
 > **Which factory-to-customer shipping routes are efficient, and which routes are causing delays or logistics bottlenecks?**
 
@@ -34,21 +31,7 @@ By analyzing shipment records, this project helps logistics teams make data-driv
 
 ---
 
-## ❗ Business Problem
-
-Nassau Candy Distributor ships products from multiple factories to customers across different states and regions. Without proper route-level visibility, the company may struggle to identify:
-
-- 🚧 Delay-prone routes
-- 🗺️ Geographic bottlenecks
-- 🚚 Slow shipping modes
-- 🏭 Underperforming factory routes
-- 📦 High-volume routes with poor delivery performance
-
-This dashboard solves that problem by providing a clear, interactive view of shipping efficiency.
-
----
-
-## 📊 Key Performance Indicators
+##  Key Performance Indicators
 
 | KPI | Description |
 |---|---|
@@ -61,36 +44,36 @@ This dashboard solves that problem by providing a clear, interactive view of shi
 
 ---
 
-## ✨ Dashboard Features
+##  Dashboard Features
 
-### 🏆 Route Efficiency
+###  Route Efficiency
 - Top 10 fastest shipping routes
 - Bottom 10 slowest shipping routes
 - Lead time distribution by factory
 - Monthly lead time trend in detailed mode
 
-### 🗺️ Geographic Map
+###  Geographic Map
 - US state-level shipping heatmap
 - Factory location markers
 - Map views by average lead time, shipment volume, and delay percentage
 
-### 🚚 Ship Mode Analysis
+###  Ship Mode Analysis
 - Lead time comparison by ship mode
 - Delay rate by shipping method
 - Shipment volume by ship mode
 - Division × Ship Mode performance heatmap
 
-### 🔍 Route Drill-Down
+###  Route Drill-Down
 - State-level shipment performance
 - Product-wise lead time analysis
 - Ship mode mix by selected state
 - Order-level shipment timeline
 
-### 🚧 Bottleneck Detection
+### Bottleneck Detection
 - Identifies high-volume states with long lead times
 - Helps prioritize logistics improvement areas
 
-### 📋 Executive Summary
+### Executive Summary
 - Automated business summary
 - Best and worst routes
 - Best and worst states
@@ -99,15 +82,15 @@ This dashboard solves that problem by providing a clear, interactive view of shi
 
 ---
 
-## 🧠 Methodology
+##  Methodology
 
-### 1️⃣ Data Cleaning
+### 1. Data Cleaning
 - Converted order and ship dates into datetime format
 - Removed invalid date records
 - Removed negative lead times
 - Prepared clean shipment records for analysis
 
-### 2️⃣ Feature Engineering
+### 2. Feature Engineering
 - Created **Lead Time** using:
 
 ```text
@@ -118,19 +101,19 @@ Lead Time = Ship Date - Order Date
 - Created route labels using factory and destination information
 - Extracted monthly order trends
 
-### 3️⃣ Analysis
+### 3.  Analysis
 - Grouped data by route, factory, state, division, and ship mode
 - Calculated average lead time, shipment count, delay count, and delay percentage
 - Created route efficiency scores and bottleneck indicators
 
-### 4️⃣ Dashboard Development
+### 4.  Dashboard Development
 - Built an interactive Streamlit dashboard
 - Added filters for date, ship mode, region, division, state, and delay threshold
 - Used Plotly visualizations for charts, maps, and drill-down analysis
 
 ---
 
-## 📈 Key Insights
+##  Key Insights
 
 - 🚚 Delivery performance varies significantly across factory-to-state routes.
 - 🗺️ Some states show higher average lead times and act as bottleneck zones.
@@ -140,17 +123,7 @@ Lead Time = Ship Date - Order Date
 
 ---
 
-## 💡 Business Recommendations
-
-- Optimize high-delay, high-volume shipping routes first.
-- Use expedited shipping only for priority or delay-prone destinations.
-- Monitor state-level bottlenecks regularly.
-- Compare factories using lead time and delay rate metrics.
-- Improve logistics planning using route-level performance trends.
-
----
-
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Tool | Purpose |
 |---|---|
@@ -159,41 +132,41 @@ Lead Time = Ship Date - Order Date
 | **NumPy** | Numerical operations |
 | **Plotly** | Interactive charts and maps |
 | **Streamlit** | Web dashboard development |
-| **Jupyter Notebook** | Exploratory data analysis |
+| **Google Collab** | Exploratory data analysis |
 
 ---
 
-## 📂 Project Structure
+##  Project Structure
 
 ```text
-Nassau-Candy-Shipping-Analysis/
+Factory-to-Customer-Shipping-Route-Efficiency-Analysis/
 │
-├── candy_app.py                         # Streamlit dashboard application
-├── candy_train_data.ipynb          # Data analysis notebook
-├── Nassau Candy Distributor.csv    # Dataset
+├── app.py                          # Streamlit dashboard application
+├── EDA_nassauu_candy.ipynb         # Data analysis notebook
+├── candy.xlsx                      # Dataset
 ├── requirements.txt                # Required Python packages
-├── Research_paper.pdf              # Project report / research paper
+├── nassau candy.xlsx               # factory mapped dataset
 └── README.md                       # Project documentation
 ```
 
 ---
 
-## 🚀 How to Run Locally
+##  How to Run Locally
 
-### 1️⃣ Clone the Repository
+### 1. Clone the Repository
 
 ```bash
 git clone <your-github-repository-link>
 cd <your-project-folder>
 ```
 
-### 2️⃣ Install Required Libraries
+### 2. Install Required Libraries
 
 ```bash
 pip install -r requirements.txt
 ```
 
-### 3️⃣ Run the Streamlit App
+### 3. Run the Streamlit App
 
 ```bash
 streamlit run app.py
@@ -201,7 +174,7 @@ streamlit run app.py
 
 ---
 
-## 📦 Required Packages
+##  Required Packages
 
 ```text
 streamlit
@@ -212,41 +185,18 @@ plotly
 
 ---
 
-## 📊 Dashboard Preview
 
-> Add your dashboard screenshot here after deployment.
+##  Conclusion
 
-```markdown
-![Dashboard Preview](your-screenshot-link-here)
-```
+This project serves as an example of how data analytics may enhance supply chain and logistics performance. The dashboard assists in determining where delivery operations are strong and where changes are required by examining shipping lead time, delay frequency, route efficiency, and geographic bottlenecks.
 
----
-
-## 🔮 Future Enhancements
-
-- Predict delivery delay using machine learning
-- Add distance-based route optimization
-- Include real-time shipment tracking
-- Add cost vs delivery speed optimization
-- Deploy advanced forecasting for route delays
+The dashboard offers an easy-to-use, interactive, and business-friendly way to track shipment performance and make more intelligent logistics choices.
 
 ---
 
-## 📌 Conclusion
+##  Author
 
-This project demonstrates how data analytics can improve logistics and supply chain performance. By analyzing shipping lead time, delay frequency, route efficiency, and geographic bottlenecks, the dashboard helps identify where delivery operations are strong and where improvements are needed.
-
-The final dashboard provides a clear, interactive, and business-friendly solution for monitoring shipping performance and making smarter logistics decisions.
-
----
-
-## 👩‍💻 Author
-
-**Prasanna rani**  
-Data Science / Data Analytics Project
+**Ramyadevi S**  
+Data Analytics Project
 
 ---
-
-## ⭐ If you found this project useful
-
-Give this repository a ⭐ and connect with me on LinkedIn.
